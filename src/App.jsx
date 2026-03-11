@@ -10,12 +10,14 @@ import Footer from "./components/Footer";
 function App() {
   return (
     <>
-      <Header />
-      <About />
-      <Projects />
-      <Testimonials />
-      <Contact />
-      <Footer />
+      <main className="w-full overflow-x-hidden">
+        <Header />
+        <About />
+        <Projects />
+        <Testimonials />
+        <Contact />
+        <Footer />
+      </main>
     </>
   );
 }
