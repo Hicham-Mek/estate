@@ -10,7 +10,7 @@ const Testimonials = () => {
       whileInView={{ opacity: 1, x: 0 }}
       viewport={{ once: true }}
       className="container mx-auto flex flex-col items-center mt-50 py-4 px-6 md:px-20 lg:px-32"
-      id="Projects"
+      id="Testimonials"
     >
       <h2 className="md:text-4xl text-xl font-bold">
         Customer{" "}
