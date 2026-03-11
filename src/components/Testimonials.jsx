@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { testimonialsData } from "../assets/assets";
+import { assets } from "../assets/assets";
 
 const Testimonials = () => {
   return (
@@ -38,7 +39,7 @@ const Testimonials = () => {
                 <img
                   key={index}
                   className="w-5 mx-0.5 inline-block"
-                  src="../../src/assets/star.png"
+                  src={assets.star_icon}
                   alt="star"
                 />
               ))}
